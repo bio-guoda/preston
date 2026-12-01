@@ -1,1 +1,191 @@
-{"hits": {"hits": [{"created": "2026-12-01T01:02:27.872432+00:00", "modified": "2026-12-01T01:02:28.102628+00:00", "id": 24702955, "conceptrecid": "22776838", "doi": "10.5281/zenodo.24702955", "conceptdoi": "10.5281/zenodo.22776838", "doi_url": "https://doi.org/10.5281/zenodo.24702955", "metadata": {"title": "Sources", "doi": "10.5281/zenodo.24702955", "publication_date": "2026-12-01", "description": "<p>Scientific works cited by trait records</p>\n<p>-(auto uploaded by <code>References Maintenance</code> 11-27-2026)-<br>-(manually updated by <code>Katja Schulz</code> 11-27-2026: change title)-</p>\n<p>&nbsp;</p>\n<p>-(auto uploaded by <code>References Maintenance</code> 11-30-2026)-</p>\n<p>-(auto uploaded by <code>References Maintenance</code> 12-01-2026)-</p>", "access_right": "open", "creators": [{"name": "Hammock, Jennifer", "affiliation": null}, {"name": "Schulz, Katja", "affiliation": null}], "dates": [{"type": "updated"}], "resource_type": {"title": "Dataset", "type": "dataset"}, "license": {"id": "cc-zero"}, "communities": [{"id": "traitbank"}], "relations": {"version": [{"index": 15, "is_last": true, "parent": {"pid_type": "recid", "pid_value": "22776838"}}]}}, "title": "Sources", "links": {"self": "https://zenodo.org/api/records/24702955", "self_html": "https://zenodo.org/records/24702955", "preview_html": "https://zenodo.org/records/24702955?preview=1", "doi": "https://doi.org/10.5281/zenodo.24702955", "self_doi": "https://doi.org/10.5281/zenodo.24702955", "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24702955", "reserve_doi": "https://zenodo.org/api/records/24702955/draft/pids/doi", "parent": "https://zenodo.org/api/records/22776838", "parent_html": "https://zenodo.org/records/22776838", "parent_doi": "https://doi.org/10.5281/zenodo.22776838", "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22776838", "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24702955/manifest", "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24702955/sequence/default", "files": "https://zenodo.org/api/records/24702955/files", "media_files": "https://zenodo.org/api/records/24702955/media-files", "latest": "https://zenodo.org/api/records/24702955/versions/latest", "latest_html": "https://zenodo.org/records/24702955/latest", "versions": "https://zenodo.org/api/records/24702955/versions", "draft": "https://zenodo.org/api/records/24702955/draft", "access_links": "https://zenodo.org/api/records/24702955/access/links", "access_grants": "https://zenodo.org/api/records/24702955/access/grants", "access_users": "https://zenodo.org/api/records/24702955/access/users", "access_request": "https://zenodo.org/api/records/24702955/access/request", "access": "https://zenodo.org/api/records/24702955/access", "communities": "https://zenodo.org/api/records/24702955/communities", "communities-suggestions": "https://zenodo.org/api/records/24702955/communities-suggestions", "request_deletion": "https://zenodo.org/api/records/24702955/request-deletion", "file_modification": "https://zenodo.org/api/records/24702955/file-modification", "quota_increase": "https://zenodo.org/api/records/24702955/quota-increase", "requests": "https://zenodo.org/api/records/24702955/requests"}, "updated": "2026-12-01T01:02:28.102628+00:00", "recid": "24702955", "revision": 4, "files": [{"id": "462b9990-30d1-4940-affd-9c4015eba21e", "key": "sources.tsv", "size": 7031494, "checksum": "md5:f37ef35e8038bca8e77cb2653092135e", "links": {"self": "https://zenodo.org/api/records/24702955/files/sources.tsv/content"}}], "swh": null, "owners": [{"id": "27007"}], "status": "published", "stats": {"downloads": 265, "unique_downloads": 258, "views": 906, "unique_views": 811, "version_downloads": 0, "version_unique_downloads": 0, "version_unique_views": 27, "version_views": 34}, "state": "done", "submitted": true}], "total": 25}, "aggregations": {"publication_date": {"buckets": [{"key": "2026", "doc_count": 25, "label": "2026", "is_selected": false}], "label": "Publication date"}, "access_status": {"buckets": [{"key": "open", "doc_count": 25, "label": "Open", "is_selected": false}], "label": "Access status"}, "resource_type": {"buckets": [{"key": "dataset", "doc_count": 25, "label": "Dataset", "is_selected": false, "inner": {"buckets": []}}], "label": "Resource types"}, "subject": {"buckets": [], "label": "Subjects"}, "file_type": {"buckets": [{"key": "tsv", "doc_count": 25, "label": "TSV", "is_selected": false}, {"key": "txt", "doc_count": 11, "label": "TXT", "is_selected": false}], "label": "File type"}}, "links": {"self": "https://zenodo.org/api/communities/traitbank/records?page=1&size=1&sort=newest", "next": "https://zenodo.org/api/communities/traitbank/records?page=2&size=1&sort=newest"}}
+{
+  "hits": {
+    "hits": [
+      {
+        "created": "2026-12-01T01:02:27.872432+00:00",
+        "modified": "2026-12-01T01:02:28.102628+00:00",
+        "id": 24702955,
+        "conceptrecid": "22776838",
+        "doi": "10.5281/zenodo.24702955",
+        "conceptdoi": "10.5281/zenodo.22776838",
+        "doi_url": "https://doi.org/10.5281/zenodo.24702955",
+        "metadata": {
+          "title": "Sources",
+          "doi": "10.5281/zenodo.24702955",
+          "publication_date": "2026-12-01",
+          "description": "<p>Scientific works cited by trait records</p>\n<p>-(auto uploaded by <code>References Maintenance</code> 11-27-2026)-<br>-(manually updated by <code>Katja Schulz</code> 11-27-2026: change title)-</p>\n<p>&nbsp;</p>\n<p>-(auto uploaded by <code>References Maintenance</code> 11-30-2026)-</p>\n<p>-(auto uploaded by <code>References Maintenance</code> 12-01-2026)-</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Hammock, Jennifer",
+              "affiliation": null
+            },
+            {
+              "name": "Schulz, Katja",
+              "affiliation": null
+            }
+          ],
+          "dates": [
+            {
+              "type": "updated"
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-zero"
+          },
+          "communities": [
+            {
+              "id": "traitbank"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 15,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "22776838"
+                }
+              }
+            ]
+          }
+        },
+        "title": "Sources",
+        "links": {
+          "self": "https://zenodo.org/api/records/24702955",
+          "self_html": "https://zenodo.org/records/24702955",
+          "preview_html": "https://zenodo.org/records/24702955?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.24702955",
+          "self_doi": "https://doi.org/10.5281/zenodo.24702955",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24702955",
+          "reserve_doi": "https://zenodo.org/api/records/24702955/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/22776838",
+          "parent_html": "https://zenodo.org/records/22776838",
+          "parent_doi": "https://doi.org/10.5281/zenodo.22776838",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22776838",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24702955/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24702955/sequence/default",
+          "files": "https://zenodo.org/api/records/24702955/files",
+          "media_files": "https://zenodo.org/api/records/24702955/media-files",
+          "latest": "https://zenodo.org/api/records/24702955/versions/latest",
+          "latest_html": "https://zenodo.org/records/24702955/latest",
+          "versions": "https://zenodo.org/api/records/24702955/versions",
+          "draft": "https://zenodo.org/api/records/24702955/draft",
+          "access_links": "https://zenodo.org/api/records/24702955/access/links",
+          "access_grants": "https://zenodo.org/api/records/24702955/access/grants",
+          "access_users": "https://zenodo.org/api/records/24702955/access/users",
+          "access_request": "https://zenodo.org/api/records/24702955/access/request",
+          "access": "https://zenodo.org/api/records/24702955/access",
+          "communities": "https://zenodo.org/api/records/24702955/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/24702955/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/24702955/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/24702955/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/24702955/quota-increase",
+          "requests": "https://zenodo.org/api/records/24702955/requests"
+        },
+        "updated": "2026-12-01T01:02:28.102628+00:00",
+        "recid": "24702955",
+        "revision": 4,
+        "files": [
+          {
+            "id": "462b9990-30d1-4940-affd-9c4015eba21e",
+            "key": "sources.tsv",
+            "size": 7031494,
+            "checksum": "md5:f37ef35e8038bca8e77cb2653092135e",
+            "links": {
+              "self": "https://zenodo.org/api/records/24702955/files/sources.tsv/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "27007"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 265,
+          "unique_downloads": 258,
+          "views": 906,
+          "unique_views": 811,
+          "version_downloads": 0,
+          "version_unique_downloads": 0,
+          "version_unique_views": 27,
+          "version_views": 34
+        },
+        "state": "done",
+        "submitted": true
+      }
+    ],
+    "total": 25
+  },
+  "aggregations": {
+    "publication_date": {
+      "buckets": [
+        {
+          "key": "2026",
+          "doc_count": 25,
+          "label": "2026",
+          "is_selected": false
+        }
+      ],
+      "label": "Publication date"
+    },
+    "access_status": {
+      "buckets": [
+        {
+          "key": "open",
+          "doc_count": 25,
+          "label": "Open",
+          "is_selected": false
+        }
+      ],
+      "label": "Access status"
+    },
+    "resource_type": {
+      "buckets": [
+        {
+          "key": "dataset",
+          "doc_count": 25,
+          "label": "Dataset",
+          "is_selected": false,
+          "inner": {
+            "buckets": []
+          }
+        }
+      ],
+      "label": "Resource types"
+    },
+    "subject": {
+      "buckets": [],
+      "label": "Subjects"
+    },
+    "file_type": {
+      "buckets": [
+        {
+          "key": "tsv",
+          "doc_count": 25,
+          "label": "TSV",
+          "is_selected": false
+        },
+        {
+          "key": "txt",
+          "doc_count": 11,
+          "label": "TXT",
+          "is_selected": false
+        }
+      ],
+      "label": "File type"
+    }
+  },
+  "links": {
+    "self": "https://zenodo.org/api/communities/traitbank/records?page=1&size=1&sort=newest",
+    "next": "https://zenodo.org/api/communities/traitbank/records?page=2&size=1&sort=newest"
+  }
+}

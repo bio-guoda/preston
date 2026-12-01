@@ -77,13 +77,38 @@ public class RegistryReaderZenodo extends ProcessorReadOnly {
     }
 
     public static void emitRequestForAdditionalRecordsIfNeeded(String sourceIri, InputStream is, StatementEmitter emitter) throws IOException {
+        IRI sourceIRI = RefNodeFactory.toIRI(sourceIri);
         JsonNode jsonNode = new ObjectMapper().readTree(is);
+        IRI selfIRI = RefNodeFactory.toIRI(jsonNode.at("/links/self").asText());
+        if (!StringUtils.equals(sourceIRI.getIRIString(), selfIRI.getIRIString())) {
+            emitter.emit(RefNodeFactory.toStatement(sourceIRI, HAD_MEMBER, selfIRI));
+
+        }
+        JsonNode hits = jsonNode.at("/hits/hits");
+        for (JsonNode hit : hits) {
+            JsonNode doiUrl = hit.at("/doi_url");
+            if (!doiUrl.isMissingNode()) {
+                IRI doiIRI = RefNodeFactory.toIRI(doiUrl.asText());
+                emitter.emit(RefNodeFactory.toStatement(selfIRI, HAD_MEMBER, doiIRI));
+                JsonNode files = hit.at("/files");
+                for (JsonNode file : files) {
+                    JsonNode checksum = file.at("/checksum");
+                    JsonNode downloadUrl = file.at("/links/self");
+                    if (!checksum.isMissingNode() && !downloadUrl.isMissingNode()) {
+                        IRI iri = RefNodeFactory.toIRI(downloadUrl.asText());
+                        emitter.emit(RefNodeFactory.toStatement(doiIRI, HAD_MEMBER, iri));
+                        emitter.emit(RefNodeFactory.toStatement(iri, HAS_VERSION, RefNodeFactory.toIRI("hash://md5/" + checksum.asText().substring(4))));
+                    }
+                }
+            }
+        }
+
         JsonNode nextUrl = jsonNode.at("/links/next");
 
-        if (nextUrl != null && StringUtils.isNoneBlank(nextUrl.asText())) {
+        if (!nextUrl.isMissingNode() && StringUtils.isNoneBlank(nextUrl.asText())) {
             IRI nextIRI = RefNodeFactory.toIRI(nextUrl.asText());
             emitter.emit(RefNodeFactory.toStatement(
-                    RefNodeFactory.toIRI(sourceIri),
+                    sourceIRI,
                     HAD_MEMBER,
                     nextIRI));
             emitter.emit(RefNodeFactory.toStatement(
