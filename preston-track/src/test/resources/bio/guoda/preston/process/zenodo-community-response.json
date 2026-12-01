@@ -1,0 +1,72 @@
+{
+  "id": "0cff9c12-65b5-4b7f-b916-141ec123186b",
+  "created": "2026-05-01T16:05:47.641775+00:00",
+  "updated": "2026-05-01T16:12:08.587504+00:00",
+  "links": {
+    "self": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b",
+    "self_html": "https://zenodo.org/communities/traitbank/",
+    "settings_html": "https://zenodo.org/communities/traitbank/settings",
+    "members_html": "https://zenodo.org/communities/traitbank/members",
+    "logo": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/logo",
+    "rename": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/rename",
+    "members": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/members",
+    "public_members": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/members/public",
+    "invitations": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/invitations",
+    "requests": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/requests",
+    "records": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/records",
+    "collection_trees": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/collection-trees",
+    "membership_requests": "https://zenodo.org/api/communities/0cff9c12-65b5-4b7f-b916-141ec123186b/membership-requests"
+  },
+  "revision_id": 3,
+  "slug": "traitbank",
+  "metadata": {
+    "title": "TraitBank",
+    "description": "Trait and taxonomic data sets for the TraitBank data store. https://eol.org/traitbank",
+    "type": {
+      "id": "project",
+      "title": {
+        "de": "Projekt",
+        "en": "Project"
+      }
+    },
+    "website": "https://eol.org/traitbank"
+  },
+  "access": {
+    "visibility": "public",
+    "members_visibility": "public",
+    "member_policy": "closed",
+    "record_submission_policy": "open",
+    "review_policy": "closed"
+  },
+  "custom_fields": {
+    "subjects": [
+      {
+        "id": "mesh:D044822",
+        "subject": "Biodiversity"
+      },
+      {
+        "id": "mesh:D000071421",
+        "subject": "Life History Traits"
+      },
+      {
+        "id": "mesh:D004463",
+        "subject": "Ecology"
+      },
+      {
+        "id": "gemet:concept/2474",
+        "subject": "Trophic ecology"
+      },
+      {
+        "id": "gemet:concept/3808",
+        "subject": "Habitat"
+      }
+    ]
+  },
+  "deletion_status": {
+    "is_deleted": false,
+    "status": "P"
+  },
+  "children": {
+    "allow": false
+  }
+}
