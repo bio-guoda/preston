@@ -17,6 +17,7 @@ import bio.guoda.preston.process.RegistryReaderOAI;
 import bio.guoda.preston.process.RegistryReaderOBIS;
 import bio.guoda.preston.process.RegistryReaderRSS;
 import bio.guoda.preston.process.RegistryReaderTaxonWorks;
+import bio.guoda.preston.process.RegistryReaderZenodoCommunity;
 import bio.guoda.preston.process.RegistryReaderZotero;
 import bio.guoda.preston.process.SciELOSoftRedirector;
 import bio.guoda.preston.process.StatementsListener;
@@ -159,6 +160,7 @@ public class CmdUpdate extends CmdTrack {
                 new RegistryReaderGoogleDrive(blobStore, queueAsListener),
                 new RegistryReaderOAI(blobStore, queueAsListener),
                 new RegistryReaderEppo(blobStore, queueAsListener),
+                new RegistryReaderZenodoCommunity(blobStore, queueAsListener),
                 new SciELOSoftRedirector(blobStore, queueAsListener)
         );
     }

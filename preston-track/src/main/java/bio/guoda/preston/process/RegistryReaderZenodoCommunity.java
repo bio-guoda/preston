@@ -21,12 +21,12 @@ import static bio.guoda.preston.RefNodeConstants.HAS_VERSION;
 import static bio.guoda.preston.RefNodeFactory.getVersion;
 import static bio.guoda.preston.RefNodeFactory.getVersionSource;
 
-public class RegistryReaderZenodo extends ProcessorReadOnly {
+public class RegistryReaderZenodoCommunity extends ProcessorReadOnly {
     public static final Pattern URL_PATTERN_ZENODO_COMMUNITY = Pattern.compile("http[s]{0,1}://(www\\.){0,1}(zenodo\\.org/(api/){0,1}communities/)(?<communityName>[^/]+)$");
     public static final Pattern URL_PATTERN_ZENODO_COMMUNITY_API = Pattern.compile("https://(www\\.){0,1}zenodo\\.org/api/communities/(?<communityName>[^/]+)/records(/.*){0,1}");
-    private static final Logger LOG = LoggerFactory.getLogger(RegistryReaderZenodo.class);
+    private static final Logger LOG = LoggerFactory.getLogger(RegistryReaderZenodoCommunity.class);
 
-    public RegistryReaderZenodo(BlobStoreReadOnly blobStoreReadOnly, StatementsListener listener) {
+    public RegistryReaderZenodoCommunity(BlobStoreReadOnly blobStoreReadOnly, StatementsListener listener) {
         super(blobStoreReadOnly, listener);
     }
 
@@ -53,7 +53,7 @@ public class RegistryReaderZenodo extends ProcessorReadOnly {
     public static void requestGroupMetadata(String url, StatementEmitter statementEmitter) {
         String communityName = getCommunityName(url);
         if (StringUtils.isNotBlank(communityName)) {
-            String zenodoCommunityRecordsRequest = "https://zenodo.org/api/community/" + communityName + "/records";
+            String zenodoCommunityRecordsRequest = "https://zenodo.org/api/communities/" + communityName + "/records";
             statementEmitter.emit(RefNodeFactory.toStatement(
                     RefNodeFactory.toIRI(zenodoCommunityRecordsRequest),
                     ALTERNATE_OF,

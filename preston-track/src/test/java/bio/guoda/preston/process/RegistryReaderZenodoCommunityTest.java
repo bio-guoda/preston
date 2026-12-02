@@ -16,12 +16,12 @@ import static org.hamcrest.Matchers.startsWith;
 import static org.hamcrest.core.Is.is;
 import static org.junit.Assert.fail;
 
-public class RegistryReaderZenodoTest {
+public class RegistryReaderZenodoCommunityTest {
 
     @Test
     public void on() {
         List<Quad> statements = new ArrayList<>();
-        RegistryReaderZenodo registerReader = new RegistryReaderZenodo(new BlobStoreReadOnly() {
+        RegistryReaderZenodoCommunity registerReader = new RegistryReaderZenodoCommunity(new BlobStoreReadOnly() {
             @Override
             public InputStream get(IRI uri) throws IOException {
                 return null;
@@ -41,14 +41,14 @@ public class RegistryReaderZenodoTest {
 
         assertThat(statements.size(), is(2));
 
-        assertThat(statements.get(0).toString(), is("<https://zenodo.org/api/community/traitbank/records> <http://www.w3.org/ns/prov#alternateOf> <https://zenodo.org/communities/traitbank> ."));
-        assertThat(statements.get(1).toString(), startsWith("<https://zenodo.org/api/community/traitbank/records> <http://purl.org/pav/hasVersion> _"));
+        assertThat(statements.get(0).toString(), is("<https://zenodo.org/api/communities/traitbank/records> <http://www.w3.org/ns/prov#alternateOf> <https://zenodo.org/communities/traitbank> ."));
+        assertThat(statements.get(1).toString(), startsWith("<https://zenodo.org/api/communities/traitbank/records> <http://purl.org/pav/hasVersion> _"));
     }
 
     @Test
     public void onCommunityList() {
         List<Quad> statements = new ArrayList<>();
-        RegistryReaderZenodo registerReader = new RegistryReaderZenodo(new BlobStoreReadOnly() {
+        RegistryReaderZenodoCommunity registerReader = new RegistryReaderZenodoCommunity(new BlobStoreReadOnly() {
             @Override
             public InputStream get(IRI uri) throws IOException {
                 if (!uri.getIRIString().equals("foo://bar")) {
@@ -71,14 +71,14 @@ public class RegistryReaderZenodoTest {
 
         assertThat(statements.size(), is(2));
 
-        assertThat(statements.get(0).toString(), is("<https://zenodo.org/api/community/traitbank/records> <http://www.w3.org/ns/prov#alternateOf> <https://zenodo.org/api/communities/traitbank> ."));
-        assertThat(statements.get(1).toString(), startsWith("<https://zenodo.org/api/community/traitbank/records> <http://purl.org/pav/hasVersion> _"));
+        assertThat(statements.get(0).toString(), is("<https://zenodo.org/api/communities/traitbank/records> <http://www.w3.org/ns/prov#alternateOf> <https://zenodo.org/api/communities/traitbank> ."));
+        assertThat(statements.get(1).toString(), startsWith("<https://zenodo.org/api/communities/traitbank/records> <http://purl.org/pav/hasVersion> _"));
     }
 
     @Test
     public void onCommunityRecordsFirstPage() {
         List<Quad> statements = new ArrayList<>();
-        RegistryReaderZenodo registerReader = new RegistryReaderZenodo(new BlobStoreReadOnly() {
+        RegistryReaderZenodoCommunity registerReader = new RegistryReaderZenodoCommunity(new BlobStoreReadOnly() {
             @Override
             public InputStream get(IRI uri) throws IOException {
                 if (!uri.getIRIString().equals("foo://bar")) {
