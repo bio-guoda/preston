@@ -1,0 +1,314 @@
+{
+  "hits": {
+    "hits": [
+      {
+        "created": "2026-11-24T19:00:16.170563+00:00",
+        "modified": "2026-11-24T19:00:16.509097+00:00",
+        "id": 24511996,
+        "conceptrecid": "22777311",
+        "doi": "10.5281/zenodo.24511996",
+        "conceptdoi": "10.5281/zenodo.22777311",
+        "doi_url": "https://doi.org/10.5281/zenodo.24511996",
+        "metadata": {
+          "title": "Brusca and Brusca, trait records and taxonomic metadata",
+          "doi": "10.5281/zenodo.24511996",
+          "publication_date": "2026-11-24",
+          "description": "<p>From: Brusca, R.C. and Brusca, G.J., 2003. Invertebrates. 2nd. Sunderland, Mass.: Sinauer Associates, 936 pp. Trait data manually transcribed.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Hammock, Jennifer",
+              "affiliation": null
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "communities": [
+            {
+              "id": "traitbank"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 3,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "22777311"
+                }
+              }
+            ]
+          }
+        },
+        "title": "Brusca and Brusca, trait records and taxonomic metadata",
+        "links": {
+          "self": "https://zenodo.org/api/records/24511996",
+          "self_html": "https://zenodo.org/records/24511996",
+          "preview_html": "https://zenodo.org/records/24511996?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.24511996",
+          "self_doi": "https://doi.org/10.5281/zenodo.24511996",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24511996",
+          "reserve_doi": "https://zenodo.org/api/records/24511996/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/22777311",
+          "parent_html": "https://zenodo.org/records/22777311",
+          "parent_doi": "https://doi.org/10.5281/zenodo.22777311",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22777311",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24511996/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24511996/sequence/default",
+          "files": "https://zenodo.org/api/records/24511996/files",
+          "media_files": "https://zenodo.org/api/records/24511996/media-files",
+          "latest": "https://zenodo.org/api/records/24511996/versions/latest",
+          "latest_html": "https://zenodo.org/records/24511996/latest",
+          "versions": "https://zenodo.org/api/records/24511996/versions",
+          "draft": "https://zenodo.org/api/records/24511996/draft",
+          "access_links": "https://zenodo.org/api/records/24511996/access/links",
+          "access_grants": "https://zenodo.org/api/records/24511996/access/grants",
+          "access_users": "https://zenodo.org/api/records/24511996/access/users",
+          "access_request": "https://zenodo.org/api/records/24511996/access/request",
+          "access": "https://zenodo.org/api/records/24511996/access",
+          "communities": "https://zenodo.org/api/records/24511996/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/24511996/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/24511996/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/24511996/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/24511996/quota-increase",
+          "requests": "https://zenodo.org/api/records/24511996/requests"
+        },
+        "updated": "2026-11-24T19:00:16.509097+00:00",
+        "recid": "24511996",
+        "revision": 4,
+        "files": [
+          {
+            "id": "c0b90196-76ff-495b-89a6-880ceb6cc3f4",
+            "key": "taxon.tsv",
+            "size": 6155,
+            "checksum": "md5:8a4a702ebda4b07709c5855ed9668d95",
+            "links": {
+              "self": "https://zenodo.org/api/records/24511996/files/taxon.tsv/content"
+            }
+          },
+          {
+            "id": "d0a3d540-15fc-47c3-9c03-9a09e74c05d7",
+            "key": "traits.tsv",
+            "size": 82153,
+            "checksum": "md5:4ef8f1d06f38c21ade227ecdc35e5a17",
+            "links": {
+              "self": "https://zenodo.org/api/records/24511996/files/traits.tsv/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "27007"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 187,
+          "unique_downloads": 184,
+          "views": 183,
+          "unique_views": 162,
+          "version_downloads": 68,
+          "version_unique_downloads": 67,
+          "version_unique_views": 17,
+          "version_views": 17
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2026-11-24T14:01:13.573749+00:00",
+        "modified": "2026-11-24T14:01:14.121400+00:00",
+        "id": 24502812,
+        "conceptrecid": "22776209",
+        "doi": "10.5281/zenodo.24502812",
+        "conceptdoi": "10.5281/zenodo.22776209",
+        "doi_url": "https://doi.org/10.5281/zenodo.24502812",
+        "metadata": {
+          "title": "TraitBank Reference Hierarchy Version 0.92",
+          "doi": "10.5281/zenodo.24502812",
+          "publication_date": "2026-11-24",
+          "description": "<p>Names and taxonomic relationships to support the new TraitBank information architecture.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Schulz, Katja",
+              "affiliation": null,
+              "orcid": "0000-0001-7134-3324"
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-zero"
+          },
+          "communities": [
+            {
+              "id": "traitbank"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 4,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "22776209"
+                }
+              }
+            ]
+          }
+        },
+        "title": "TraitBank Reference Hierarchy Version 0.92",
+        "links": {
+          "self": "https://zenodo.org/api/records/24502812",
+          "self_html": "https://zenodo.org/records/24502812",
+          "preview_html": "https://zenodo.org/records/24502812?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.24502812",
+          "self_doi": "https://doi.org/10.5281/zenodo.24502812",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24502812",
+          "reserve_doi": "https://zenodo.org/api/records/24502812/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/22776209",
+          "parent_html": "https://zenodo.org/records/22776209",
+          "parent_doi": "https://doi.org/10.5281/zenodo.22776209",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22776209",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24502812/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24502812/sequence/default",
+          "files": "https://zenodo.org/api/records/24502812/files",
+          "media_files": "https://zenodo.org/api/records/24502812/media-files",
+          "latest": "https://zenodo.org/api/records/24502812/versions/latest",
+          "latest_html": "https://zenodo.org/records/24502812/latest",
+          "versions": "https://zenodo.org/api/records/24502812/versions",
+          "draft": "https://zenodo.org/api/records/24502812/draft",
+          "access_links": "https://zenodo.org/api/records/24502812/access/links",
+          "access_grants": "https://zenodo.org/api/records/24502812/access/grants",
+          "access_users": "https://zenodo.org/api/records/24502812/access/users",
+          "access_request": "https://zenodo.org/api/records/24502812/access/request",
+          "access": "https://zenodo.org/api/records/24502812/access",
+          "communities": "https://zenodo.org/api/records/24502812/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/24502812/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/24502812/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/24502812/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/24502812/quota-increase",
+          "requests": "https://zenodo.org/api/records/24502812/requests"
+        },
+        "updated": "2026-11-24T14:01:14.121400+00:00",
+        "recid": "24502812",
+        "revision": 4,
+        "files": [
+          {
+            "id": "1f3852f3-cdb2-4811-bc4b-f2353c5284ec",
+            "key": "tbHierarchyV092.tsv",
+            "size": 1192350483,
+            "checksum": "md5:fc7be1d57cb7dff37bc1673ed6cd91f4",
+            "links": {
+              "self": "https://zenodo.org/api/records/24502812/files/tbHierarchyV092.tsv/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1158750"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 219,
+          "unique_downloads": 211,
+          "views": 320,
+          "unique_views": 258,
+          "version_downloads": 134,
+          "version_unique_downloads": 131,
+          "version_unique_views": 28,
+          "version_views": 30
+        },
+        "state": "done",
+        "submitted": true
+      }
+    ],
+    "total": 27
+  },
+  "aggregations": {
+    "publication_date": {
+      "buckets": [
+        {
+          "key": "2026",
+          "doc_count": 27,
+          "label": "2026",
+          "is_selected": false
+        }
+      ],
+      "label": "Publication date"
+    },
+    "access_status": {
+      "buckets": [
+        {
+          "key": "open",
+          "doc_count": 27,
+          "label": "Open",
+          "is_selected": false
+        }
+      ],
+      "label": "Access status"
+    },
+    "resource_type": {
+      "buckets": [
+        {
+          "key": "dataset",
+          "doc_count": 27,
+          "label": "Dataset",
+          "is_selected": false,
+          "inner": {
+            "buckets": []
+          }
+        }
+      ],
+      "label": "Resource types"
+    },
+    "subject": {
+      "buckets": [
+        {
+          "key": "TraitBank from DwCA",
+          "doc_count": 2,
+          "label": "TraitBank from DwCA",
+          "is_selected": false
+        }
+      ],
+      "label": "Subjects"
+    },
+    "file_type": {
+      "buckets": [
+        {
+          "key": "tsv",
+          "doc_count": 22,
+          "label": "TSV",
+          "is_selected": false
+        },
+        {
+          "key": "gz",
+          "doc_count": 5,
+          "label": "GZ",
+          "is_selected": false
+        },
+        {
+          "key": "bin",
+          "doc_count": 4,
+          "label": "BIN",
+          "is_selected": false
+        }
+      ],
+      "label": "File type"
+    }
+  },
+  "links": {
+    "prev": "https://zenodo.org/api/communities/traitbank/records?page=1&size=25&sort=newest",
+    "self": "https://zenodo.org/api/communities/traitbank/records?page=2&size=25&sort=newest"
+  }
+}
